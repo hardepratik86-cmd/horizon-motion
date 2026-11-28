@@ -9,7 +9,7 @@ An animated, responsive website for the Motion Sickness Glasses student project.
 
 A navy-and-lime theme, animated liquid-ring illustration, scroll reveals, an
 accessible photo gallery and an interactive companion-app concept preview.
-All five original project photos are stored locally. The website uses plain HTML,
+All five original project photos and five additional supplied print photographs are stored locally. The website uses plain HTML,
 CSS and JavaScript, with no build tools, external libraries or tracking services.
 The app preview is illustrative only; it does not collect health information.
 
@@ -31,7 +31,8 @@ Original project: https://github.com/krushnakalhapure2009-ux/motion-sickness-gla
 Project team: **Krushna Kalhapure, Pratik Harde and Vedant Jondhale**,
 Sanjivani University.
 
-All five project photos were copied unchanged from the reference repository.
+The five original project photos were copied unchanged from the reference repository.
+Five additional user-supplied photographs show the 3D printed frame, rings and printing process in a dedicated section.
 The original MIT copyright and license notice are retained in LICENSE.
 
 The liquid-ring concept was popularised by Boarding Ring and Citroën’s SEETROËN.

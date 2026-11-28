@@ -267,3 +267,44 @@ html.animations-paused { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal.ready { opacity: 1; transform: none; }
 }
+
+/* Physical 3D printed model — supplied project photography. */
+.printed-model { padding-block: 90px; background: #e9ede3; }
+.printed-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 7vw; align-items: center; margin-top: 45px; }
+.printed-photo { min-width: 0; margin: 0; }
+.printed-photo .gallery-item { display: block; background: #d4ded5; }
+.printed-feature .gallery-item img { height: auto; aspect-ratio: 3 / 4; object-fit: contain; max-height: 660px; }
+.printed-photo figcaption { margin-top: 14px; font-size: 11px; color: var(--muted); line-height: 1.6; }
+.printed-feature figcaption { font-size: 9px; letter-spacing: 1.5px; }
+.printed-zoom { position: absolute; right: 16px; bottom: 16px; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--lime); color: var(--navy); font-size: 22px; }
+.printed-badge { display: inline-block; padding: 7px 12px; border: 1px solid #b2c3a1; border-radius: 20px; font-size: 8px; letter-spacing: 1.6px; }
+.printed-story h3 { font-size: clamp(30px, 3.2vw, 46px); letter-spacing: -1.3px; line-height: 1.15; margin: 25px 0; }
+.printed-story h3 em { color: #627748; }
+.printed-story > p { color: var(--muted); font-size: 14px; }
+.printed-details { margin: 25px 0; }
+.printed-details > div { padding: 15px 0; border-top: 1px solid #c3cdbb; }
+.printed-details dt { font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+.printed-details dd { margin: 0; font-size: 12px; color: var(--muted); }
+.printed-story .printed-note { font-size: 11px; margin-bottom: 22px; }
+.printed-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin-top: 55px; }
+.printed-gallery img { aspect-ratio: 4 / 3; object-fit: contain; }
+.printed-photo-index { color: #617744; font-weight: 600; padding-right: 5px; }
+.printed-gallery-hint { margin-top: 25px; color: var(--muted); font-size: 11px; text-align: center; }
+@media (min-width: 761px) and (max-width: 1050px) {
+  .header nav { gap: 14px; font-size: 11px; }
+  .header .nav-cta { padding-inline: 13px; }
+}
+@media (max-width: 900px) {
+  .printed-feature { gap: 35px; }
+  .printed-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+}
+@media (max-width: 760px) {
+  .printed-model { padding-block: 65px; }
+  .printed-feature { grid-template-columns: 1fr; gap: 35px; margin-top: 30px; }
+  .printed-feature .gallery-item img { max-height: none; }
+  .printed-story h3 { font-size: 36px; }
+  .printed-gallery { margin-top: 40px; }
+}
+@media (max-width: 420px) {
+  .printed-gallery { grid-template-columns: 1fr; }
+}
